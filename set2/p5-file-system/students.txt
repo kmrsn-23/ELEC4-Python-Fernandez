@@ -1,0 +1,5 @@
+2023-001|Kemerson Fernandez|BSIT-IV-C|90.0
+2023-002|Alina Viray|BSIT-IV-C|99.0
+2023-003|Vladilyn Ranola|BSIT-IV-C|95.0
+2023-004|Jenelle Sabal|BSIT-IV-C|90.0
+2023-005|Jean Gamba|BSIT-IV-C|90.0
